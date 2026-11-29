@@ -122,151 +122,235 @@ One-command, reproducible **Wayland desktop** for CachyOS with a "Dark Glass" th
 
 Vietnamese translations (**Việt hóa**) released under the **HoangDuc** brand — **92 titles**, grouped by engine / asset pipeline.
 
-<p>
-  <img src="Img/FontTools.png" width="60" height="60" alt="Font Tools" title="Font Tools" />
-  <img src="Img/SteamAchievement.png" width="60" height="60" alt="Steam Achievement" title="Steam Achievement" />
-  <img src="Img/Rust.png" width="60" height="60" alt="Rust (server)" title="Rust — dedicated server" />
-  <img src="Img/Arma3.png" width="60" height="60" alt="Arma 3 (server)" title="Arma 3 — dedicated server" />
-  <br><sub>Companion tools &amp; supported dedicated servers</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Tools-(35)-025E8C?style=for-the-badge&logo=Dependabot&logoColor=white&color=0891b2&labelColor=025E8C" alt="Tools" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>Companion tools &amp; supported dedicated servers</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/FontTools.png" width="60" height="60" alt="Font Tools" title="Font Tools" />
+      <img src="Img/SteamAchievement.png" width="60" height="60" alt="Steam Achievement" title="Steam Achievement" />
+      <img src="Img/Rust.png" width="60" height="60" alt="Rust (server)" title="Rust — dedicated server" />
+      <img src="Img/Arma3.png" width="60" height="60" alt="Arma 3 (server)" title="Arma 3 — dedicated server" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Unreal%20Engine-(35)-0E1128?style=for-the-badge&logo=UnrealEngine&logoColor=white&color=0891b2&labelColor=0E1128" alt="Unreal Engine" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>UE3 / UE4 / UE5 · <code>.pak</code> · <code>.locres</code> · IoStore (<code>.utoc/.ucas</code>)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/BlackMythWukong.png" width="60" height="60" alt="Black Myth: Wukong" title="Black Myth: Wukong" />
+      <img src="Img/WuchangFallenFeathers.png" width="60" height="60" alt="Wuchang: Fallen Feathers" title="Wuchang: Fallen Feathers" />
+      <img src="Img/ClairObscurExpedition33.png" width="60" height="60" alt="Clair Obscur: Expedition 33" title="Clair Obscur: Expedition 33" />
+      <img src="Img/StellarBlade.png" width="60" height="60" alt="Stellar Blade" title="Stellar Blade" />
+      <img src="Img/StellarBladeBloodRain.png" width="60" height="60" alt="Stellar Blade: Blood Rain" title="Stellar Blade: Blood Rain" />
+      <img src="Img/LiesofP.png" width="60" height="60" alt="Lies of P" title="Lies of P" />
+      <img src="Img/PhantomBladeZero.png" width="60" height="60" alt="Phantom Blade Zero" title="Phantom Blade Zero" />
+      <img src="Img/SwordandFairy7.png" width="60" height="60" alt="Sword and Fairy 7" title="Sword and Fairy 7" />
+      <img src="Img/SwordsOfLegends.png" width="60" height="60" alt="Swords of Legends" title="Swords of Legends" />
+      <img src="Img/AWhisperOfFallJinyiwei.png" width="60" height="60" alt="A Whisper of Fall: Jinyiwei" title="A Whisper of Fall: Jinyiwei" />
+      <img src="Img/TheBloodOfDawnwalker.png" width="60" height="60" alt="The Blood of Dawnwalker" title="The Blood of Dawnwalker" />
+      <img src="Img/GuardiansoftheWildSky.png" width="60" height="60" alt="Guardians of the Wild Sky" title="Guardians of the Wild Sky" />
+      <img src="Img/WutheringWaves.png" width="60" height="60" alt="Wuthering Waves" title="Wuthering Waves" />
+      <img src="Img/THRONEANDLIBERTY.png" width="60" height="60" alt="Throne and Liberty" title="Throne and Liberty" />
+      <img src="Img/FinalFantasy7RemakeIntergrade.png" width="60" height="60" alt="Final Fantasy VII Remake Intergrade" title="Final Fantasy VII Remake Intergrade" />
+      <img src="Img/FinalFantasy7Rebirth.png" width="60" height="60" alt="Final Fantasy VII Rebirth" title="Final Fantasy VII Rebirth" />
+      <img src="Img/HogwartsLegacy.png" width="60" height="60" alt="Hogwarts Legacy" title="Hogwarts Legacy" />
+      <img src="Img/AtomicHeart.png" width="60" height="60" alt="Atomic Heart" title="Atomic Heart" />
+      <img src="Img/DaysGone.png" width="60" height="60" alt="Days Gone" title="Days Gone" />
+      <img src="Img/DeadIsland2.png" width="60" height="60" alt="Dead Island 2" title="Dead Island 2" />
+      <img src="Img/StateofDecay2.png" width="60" height="60" alt="State of Decay 2" title="State of Decay 2" />
+      <img src="Img/RemnantII.png" width="60" height="60" alt="Remnant II" title="Remnant II" />
+      <img src="Img/CommandosOrigins.png" width="60" height="60" alt="Commandos: Origins" title="Commandos: Origins" />
+      <img src="Img/DarksidersIII.png" width="60" height="60" alt="Darksiders III" title="Darksiders III" />
+      <img src="Img/DarksidersGenesis.png" width="60" height="60" alt="Darksiders Genesis" title="Darksiders Genesis" />
+      <img src="Img/Ghostrunner.png" width="60" height="60" alt="Ghostrunner" title="Ghostrunner" />
+      <img src="Img/Ghostrunner2.png" width="60" height="60" alt="Ghostrunner 2" title="Ghostrunner 2" />
+      <img src="Img/Palworld.png" width="60" height="60" alt="Palworld" title="Palworld" />
+      <img src="Img/ConanExiles.png" width="60" height="60" alt="Conan Exiles" title="Conan Exiles" />
+      <img src="Img/SCUM.png" width="60" height="60" alt="SCUM" title="SCUM" />
+      <img src="Img/ARKSurvivalEvolved.png" width="60" height="60" alt="ARK: Survival Evolved" title="ARK: Survival Evolved" />
+      <img src="Img/ARKSurvivalAscended.png" width="60" height="60" alt="ARK: Survival Ascended" title="ARK: Survival Ascended" />
+      <img src="Img/KillingFloor.png" width="60" height="60" alt="Killing Floor" title="Killing Floor" />
+      <img src="Img/KillingFloor2.png" width="60" height="60" alt="Killing Floor 2" title="Killing Floor 2" />
+      <img src="Img/MirrorIsEdge.png" width="60" height="60" alt="Mirror's Edge" title="Mirror's Edge" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Capcom%20RE%20Engine%20/%20MT%20Framework-(10)-0E1128?style=for-the-badge&logo=UnrealEngine&logoColor=white&color=0891b2&labelColor=0E1128" alt="Capcom" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>.pak</code> · <code>.msg</code> · custom font injection</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/ResidentEvil7Biohazard.png" width="60" height="60" alt="Resident Evil 7: Biohazard" title="Resident Evil 7: Biohazard" />
+      <img src="Img/ResidentEvilVillage.png" width="60" height="60" alt="Resident Evil Village" title="Resident Evil Village" />
+      <img src="Img/ResidentEvilRequiem.png" width="60" height="60" alt="Resident Evil Requiem" title="Resident Evil Requiem" />
+      <img src="Img/ResidentEvilVeronica.png" width="60" height="60" alt="Resident Evil Code: Veronica" title="Resident Evil Code: Veronica" />
+      <img src="Img/DevilMayCry5.png" width="60" height="60" alt="Devil May Cry 5" title="Devil May Cry 5" />
+      <img src="Img/MonsterHunterWorld.png" width="60" height="60" alt="Monster Hunter: World" title="Monster Hunter: World" />
+      <img src="Img/MonsterHunterRise.png" width="60" height="60" alt="Monster Hunter Rise" title="Monster Hunter Rise" />
+      <img src="Img/MonsterHunterWilds.png" width="60" height="60" alt="Monster Hunter Wilds" title="Monster Hunter Wilds" />
+      <img src="Img/PRAGMATA.png" width="60" height="60" alt="PRAGMATA" title="PRAGMATA" />
+      <img src="Img/OnimushaWayOfTheSword.png" width="60" height="60" alt="Onimusha: Way of the Sword" title="Onimusha: Way of the Sword" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/From%20Software-(5)-0E1128?style=for-the-badge&logo=UnrealEngine&logoColor=white&color=0891b2&labelColor=0E1128" alt="From Software" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>BHD5 · DCX · BND · FMG · Scaleform / CCM fonts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/DarkSouls.png" width="60" height="60" alt="Dark Souls" title="Dark Souls" />
+      <img src="Img/DarkSoulsII.png" width="60" height="60" alt="Dark Souls II" title="Dark Souls II" />
+      <img src="Img/DarkSoulsIII.png" width="60" height="60" alt="Dark Souls III" title="Dark Souls III" />
+      <img src="Img/SekiroShadowsDieTwice.png" width="60" height="60" alt="Sekiro: Shadows Die Twice" title="Sekiro: Shadows Die Twice" />
+      <img src="Img/EldenRing.png" width="60" height="60" alt="Elden Ring" title="Elden Ring" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/CD%20Projekt%20RED%20—%20REDengine-(2)-DC0D15?style=for-the-badge&logo=CDProjekt&logoColor=white&color=0891b2&labelColor=DC0D15" alt="CD Projekt RED — REDengine" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>BHD5 · DCX · BND · FMG · Scaleform / CCM fonts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/TheWitcher3.png" width="60" height="60" alt="The Witcher 3: Wild Hunt" title="The Witcher 3: Wild Hunt" />
+      <img src="Img/Cyberpunk2077.png" width="60" height="60" alt="Cyberpunk 2077" title="Cyberpunk 2077" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Ubisoft-(8)-000000?style=for-the-badge&logo=Ubisoft&logoColor=white&color=0891b2&labelColor=000000" alt="Ubisoft — Dunia / AnvilNext / Disrupt" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>.fat/.dat</code> archives (FAT v9–v11) · oasis string tables · <code>.ffd</code> + SDF atlas fonts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/FarCry3.png" width="60" height="60" alt="Far Cry 3" title="Far Cry 3" />
+      <img src="Img/FarCry4.png" width="60" height="60" alt="Far Cry 4" title="Far Cry 4" />
+      <img src="Img/FarCryPrimal.png" width="60" height="60" alt="Far Cry Primal" title="Far Cry Primal" />
+      <img src="Img/FarCry5.png" width="60" height="60" alt="Far Cry 5" title="Far Cry 5" />
+      <img src="Img/FarCry6.png" width="60" height="60" alt="Far Cry 6" title="Far Cry 6" />
+      <img src="Img/AssassinsCreedSValhalla.png" width="60" height="60" alt="Assassin's Creed Valhalla" title="Assassin's Creed Valhalla" />
+      <img src="Img/WatchDogs1.png" width="60" height="60" alt="Watch Dogs" title="Watch Dogs" />
+      <img src="Img/WatchDogs2.png" width="60" height="60" alt="Watch Dogs 2" title="Watch Dogs 2" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Rockstar%20Games-(4)-F74843?style=for-the-badge&logo=RockstarGames&logoColor=white&color=0891b2&labelColor=F74843" alt="Rockstar Games — RAGE" />
+    </td>
+    <td width="50%" valign="top">
+      <sub></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/GrandTheftAutoIV.png" width="60" height="60" alt="Grand Theft Auto IV" title="Grand Theft Auto IV" />
+      <img src="Img/GrandTheftAutoV.png" width="60" height="60" alt="Grand Theft Auto V" title="Grand Theft Auto V" />
+      <img src="Img/GrandTheftAutoVI.png" width="60" height="60" alt="Grand Theft Auto VI" title="Grand Theft Auto VI" />
+      <img src="Img/RedDeadRedemptionII.png" width="60" height="60" alt="Red Dead Redemption 2" title="Red Dead Redemption 2" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/4A%20Engine%20·%20Valve%20Source-(4)-F74843?style=for-the-badge&logo=Valve&logoColor=white&color=0891b2&labelColor=F74843" alt="4A Engine · Valve Source" />
+    </td>
+    <td width="50%" valign="top">
+      <sub></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/MetroLastLightRedux.png" width="60" height="60" alt="Metro: Last Light Redux" title="Metro: Last Light Redux" />
+      <img src="Img/MetroExodus.png" width="60" height="60" alt="Metro Exodus" title="Metro Exodus" />
+      <img src="Img/Left4Dead2.png" width="60" height="60" alt="Left 4 Dead 2" title="Left 4 Dead 2" />
+      <img src="Img/CSGO.png" width="60" height="60" alt="Counter-Strike: Global Offensive" title="Counter-Strike: Global Offensive" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Other%20Engines-(24)-FFFFFF?style=for-the-badge&logo=Unity&logoColor=black&color=0891b2&labelColor=FFFFFF" alt="Other engines (proprietary / Unity)" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>Larian Divinity · BlackSpace (PAZ/paloc) · id Tech · Decima · Unity CSV · …</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="Img/Baldur'sGate3.png" width="60" height="60" alt="Baldur's Gate 3" title="Baldur's Gate 3" />
+      <img src="Img/CrimsonDesert.png" width="60" height="60" alt="Crimson Desert" title="Crimson Desert" />
+      <img src="Img/WhereWindsMeet.png" width="60" height="60" alt="Where Winds Meet" title="Where Winds Meet" />
+      <img src="Img/TheNextStopJianghuII.png" width="60" height="60" alt="The Next Stop: Jianghu II" title="The Next Stop: Jianghu II" />
+      <img src="Img/AgeOfWushu.png" width="60" height="60" alt="Age of Wushu" title="Age of Wushu" />
+      <img src="Img/7DaysToDie.png" width="60" height="60" alt="7 Days to Die" title="7 Days to Die" />
+      <img src="Img/GodOfWar.png" width="60" height="60" alt="God of War" title="God of War" />
+      <img src="Img/HorizonZeroDawn.png" width="60" height="60" alt="Horizon Zero Dawn" title="Horizon Zero Dawn" />
+      <img src="Img/SpiderManMilesMorales.png" width="60" height="60" alt="Marvel's Spider-Man: Miles Morales" title="Marvel's Spider-Man: Miles Morales" />
+      <img src="Img/DoomEternal.png" width="60" height="60" alt="DOOM Eternal" title="DOOM Eternal" />
+      <img src="Img/RiseOfTheTombRaider.png" width="60" height="60" alt="Rise of the Tomb Raider" title="Rise of the Tomb Raider" />
+      <img src="Img/Mafia.png" width="60" height="60" alt="Mafia" title="Mafia" />
+      <img src="Img/MafiaII.png" width="60" height="60" alt="Mafia II" title="Mafia II" />
+      <img src="Img/MafiaIII.png" width="60" height="60" alt="Mafia III" title="Mafia III" />
+      <img src="Img/Darksiders.png" width="60" height="60" alt="Darksiders" title="Darksiders" />
+      <img src="Img/DarksidersII.png" width="60" height="60" alt="Darksiders II" title="Darksiders II" />
+      <img src="Img/Payday2.png" width="60" height="60" alt="PAYDAY 2" title="PAYDAY 2" />
+      <img src="Img/ShadowWarrior2.png" width="60" height="60" alt="Shadow Warrior 2" title="Shadow Warrior 2" />
+      <img src="Img/WorldWarZ.png" width="60" height="60" alt="World War Z" title="World War Z" />
+      <img src="Img/GrimDawn.png" width="60" height="60" alt="Grim Dawn" title="Grim Dawn" />
+      <img src="Img/TorchlightI.png" width="60" height="60" alt="Torchlight" title="Torchlight" />
+      <img src="Img/TorchlightII.png" width="60" height="60" alt="Torchlight II" title="Torchlight II" />
+      <img src="Img/TorchlightIII.png" width="60" height="60" alt="Torchlight III" title="Torchlight III" />
+      <img src="Img/CivilizationVI.png" width="60" height="60" alt="Sid Meier's Civilization VI" title="Sid Meier's Civilization VI" />
+    </td>
+  </tr>
+</table>
 
-#### Unreal Engine &nbsp;<sub>(35)</sub>
-<sub>UE3 / UE4 / UE5 · <code>.pak</code> · <code>.locres</code> · IoStore (<code>.utoc/.ucas</code>)</sub>
+---
 
-<p>
-  <img src="Img/BlackMythWukong.png" width="60" height="60" alt="Black Myth: Wukong" title="Black Myth: Wukong" />
-  <img src="Img/WuchangFallenFeathers.png" width="60" height="60" alt="Wuchang: Fallen Feathers" title="Wuchang: Fallen Feathers" />
-  <img src="Img/ClairObscurExpedition33.png" width="60" height="60" alt="Clair Obscur: Expedition 33" title="Clair Obscur: Expedition 33" />
-  <img src="Img/StellarBlade.png" width="60" height="60" alt="Stellar Blade" title="Stellar Blade" />
-  <img src="Img/StellarBladeBloodRain.png" width="60" height="60" alt="Stellar Blade: Blood Rain" title="Stellar Blade: Blood Rain" />
-  <img src="Img/LiesofP.png" width="60" height="60" alt="Lies of P" title="Lies of P" />
-  <img src="Img/PhantomBladeZero.png" width="60" height="60" alt="Phantom Blade Zero" title="Phantom Blade Zero" />
-  <img src="Img/SwordandFairy7.png" width="60" height="60" alt="Sword and Fairy 7" title="Sword and Fairy 7" />
-  <img src="Img/SwordsOfLegends.png" width="60" height="60" alt="Swords of Legends" title="Swords of Legends" />
-  <img src="Img/AWhisperOfFallJinyiwei.png" width="60" height="60" alt="A Whisper of Fall: Jinyiwei" title="A Whisper of Fall: Jinyiwei" />
-  <img src="Img/TheBloodOfDawnwalker.png" width="60" height="60" alt="The Blood of Dawnwalker" title="The Blood of Dawnwalker" />
-  <img src="Img/GuardiansoftheWildSky.png" width="60" height="60" alt="Guardians of the Wild Sky" title="Guardians of the Wild Sky" />
-  <img src="Img/WutheringWaves.png" width="60" height="60" alt="Wuthering Waves" title="Wuthering Waves" />
-  <img src="Img/THRONEANDLIBERTY.png" width="60" height="60" alt="Throne and Liberty" title="Throne and Liberty" />
-  <img src="Img/FinalFantasy7RemakeIntergrade.png" width="60" height="60" alt="Final Fantasy VII Remake Intergrade" title="Final Fantasy VII Remake Intergrade" />
-  <img src="Img/FinalFantasy7Rebirth.png" width="60" height="60" alt="Final Fantasy VII Rebirth" title="Final Fantasy VII Rebirth" />
-  <img src="Img/HogwartsLegacy.png" width="60" height="60" alt="Hogwarts Legacy" title="Hogwarts Legacy" />
-  <img src="Img/AtomicHeart.png" width="60" height="60" alt="Atomic Heart" title="Atomic Heart" />
-  <img src="Img/DaysGone.png" width="60" height="60" alt="Days Gone" title="Days Gone" />
-  <img src="Img/DeadIsland2.png" width="60" height="60" alt="Dead Island 2" title="Dead Island 2" />
-  <img src="Img/StateofDecay2.png" width="60" height="60" alt="State of Decay 2" title="State of Decay 2" />
-  <img src="Img/RemnantII.png" width="60" height="60" alt="Remnant II" title="Remnant II" />
-  <img src="Img/CommandosOrigins.png" width="60" height="60" alt="Commandos: Origins" title="Commandos: Origins" />
-  <img src="Img/DarksidersIII.png" width="60" height="60" alt="Darksiders III" title="Darksiders III" />
-  <img src="Img/DarksidersGenesis.png" width="60" height="60" alt="Darksiders Genesis" title="Darksiders Genesis" />
-  <img src="Img/Ghostrunner.png" width="60" height="60" alt="Ghostrunner" title="Ghostrunner" />
-  <img src="Img/Ghostrunner2.png" width="60" height="60" alt="Ghostrunner 2" title="Ghostrunner 2" />
-  <img src="Img/Palworld.png" width="60" height="60" alt="Palworld" title="Palworld" />
-  <img src="Img/ConanExiles.png" width="60" height="60" alt="Conan Exiles" title="Conan Exiles" />
-  <img src="Img/SCUM.png" width="60" height="60" alt="SCUM" title="SCUM" />
-  <img src="Img/ARKSurvivalEvolved.png" width="60" height="60" alt="ARK: Survival Evolved" title="ARK: Survival Evolved" />
-  <img src="Img/ARKSurvivalAscended.png" width="60" height="60" alt="ARK: Survival Ascended" title="ARK: Survival Ascended" />
-  <img src="Img/KillingFloor.png" width="60" height="60" alt="Killing Floor" title="Killing Floor" />
-  <img src="Img/KillingFloor2.png" width="60" height="60" alt="Killing Floor 2" title="Killing Floor 2" />
-  <img src="Img/MirrorIsEdge.png" width="60" height="60" alt="Mirror's Edge" title="Mirror's Edge" />
-</p>
+## 🎮 Server Manager
 
-#### Capcom — RE Engine / MT Framework &nbsp;<sub>(10)</sub>
-<sub><code>.pak</code> · <code>.msg</code> · custom font injection</sub>
-
-<p>
-  <img src="Img/ResidentEvil7Biohazard.png" width="60" height="60" alt="Resident Evil 7: Biohazard" title="Resident Evil 7: Biohazard" />
-  <img src="Img/ResidentEvilVillage.png" width="60" height="60" alt="Resident Evil Village" title="Resident Evil Village" />
-  <img src="Img/ResidentEvilRequiem.png" width="60" height="60" alt="Resident Evil Requiem" title="Resident Evil Requiem" />
-  <img src="Img/ResidentEvilVeronica.png" width="60" height="60" alt="Resident Evil Code: Veronica" title="Resident Evil Code: Veronica" />
-  <img src="Img/DevilMayCry5.png" width="60" height="60" alt="Devil May Cry 5" title="Devil May Cry 5" />
-  <img src="Img/MonsterHunterWorld.png" width="60" height="60" alt="Monster Hunter: World" title="Monster Hunter: World" />
-  <img src="Img/MonsterHunterRise.png" width="60" height="60" alt="Monster Hunter Rise" title="Monster Hunter Rise" />
-  <img src="Img/MonsterHunterWilds.png" width="60" height="60" alt="Monster Hunter Wilds" title="Monster Hunter Wilds" />
-  <img src="Img/PRAGMATA.png" width="60" height="60" alt="PRAGMATA" title="PRAGMATA" />
-  <img src="Img/OnimushaWayOfTheSword.png" width="60" height="60" alt="Onimusha: Way of the Sword" title="Onimusha: Way of the Sword" />
-</p>
-
-#### FromSoftware &nbsp;<sub>(5)</sub>
-<sub>BHD5 · DCX · BND · FMG · Scaleform / CCM fonts</sub>
-
-<p>
-  <img src="Img/DarkSouls.png" width="60" height="60" alt="Dark Souls" title="Dark Souls" />
-  <img src="Img/DarkSoulsII.png" width="60" height="60" alt="Dark Souls II" title="Dark Souls II" />
-  <img src="Img/DarkSoulsIII.png" width="60" height="60" alt="Dark Souls III" title="Dark Souls III" />
-  <img src="Img/SekiroShadowsDieTwice.png" width="60" height="60" alt="Sekiro: Shadows Die Twice" title="Sekiro: Shadows Die Twice" />
-  <img src="Img/EldenRing.png" width="60" height="60" alt="Elden Ring" title="Elden Ring" />
-</p>
-
-#### CD Projekt RED — REDengine &nbsp;<sub>(2)</sub>
-<sub>REDengine 3 (<code>w3strings</code>) · REDengine 4</sub>
-
-<p>
-  <img src="Img/TheWitcher3.png" width="60" height="60" alt="The Witcher 3: Wild Hunt" title="The Witcher 3: Wild Hunt" />
-  <img src="Img/Cyberpunk2077.png" width="60" height="60" alt="Cyberpunk 2077" title="Cyberpunk 2077" />
-</p>
-
-#### Ubisoft — Dunia / AnvilNext / Disrupt &nbsp;<sub>(8)</sub>
-<sub><code>.fat/.dat</code> archives (FAT v9–v11) · oasis string tables · <code>.ffd</code> + SDF atlas fonts</sub>
-
-<p>
-  <img src="Img/FarCry3.png" width="60" height="60" alt="Far Cry 3" title="Far Cry 3" />
-  <img src="Img/FarCry4.png" width="60" height="60" alt="Far Cry 4" title="Far Cry 4" />
-  <img src="Img/FarCryPrimal.png" width="60" height="60" alt="Far Cry Primal" title="Far Cry Primal" />
-  <img src="Img/FarCry5.png" width="60" height="60" alt="Far Cry 5" title="Far Cry 5" />
-  <img src="Img/FarCry6.png" width="60" height="60" alt="Far Cry 6" title="Far Cry 6" />
-  <img src="Img/AssassinsCreedSValhalla.png" width="60" height="60" alt="Assassin's Creed Valhalla" title="Assassin's Creed Valhalla" />
-  <img src="Img/WatchDogs1.png" width="60" height="60" alt="Watch Dogs" title="Watch Dogs" />
-  <img src="Img/WatchDogs2.png" width="60" height="60" alt="Watch Dogs 2" title="Watch Dogs 2" />
-</p>
-
-#### Rockstar Games — RAGE &nbsp;<sub>(4)</sub>
-
-<p>
-  <img src="Img/GrandTheftAutoIV.png" width="60" height="60" alt="Grand Theft Auto IV" title="Grand Theft Auto IV" />
-  <img src="Img/GrandTheftAutoV.png" width="60" height="60" alt="Grand Theft Auto V" title="Grand Theft Auto V" />
-  <img src="Img/GrandTheftAutoVI.png" width="60" height="60" alt="Grand Theft Auto VI" title="Grand Theft Auto VI" />
-  <img src="Img/RedDeadRedemptionII.png" width="60" height="60" alt="Red Dead Redemption 2" title="Red Dead Redemption 2" />
-</p>
-
-#### 4A Engine · Valve Source &nbsp;<sub>(4)</sub>
-
-<p>
-  <img src="Img/MetroLastLightRedux.png" width="60" height="60" alt="Metro: Last Light Redux" title="Metro: Last Light Redux" />
-  <img src="Img/MetroExodus.png" width="60" height="60" alt="Metro Exodus" title="Metro Exodus" />
-  <img src="Img/Left4Dead2.png" width="60" height="60" alt="Left 4 Dead 2" title="Left 4 Dead 2" />
-  <img src="Img/CSGO.png" width="60" height="60" alt="Counter-Strike: Global Offensive" title="Counter-Strike: Global Offensive" />
-</p>
-
-#### Other engines (proprietary / Unity) &nbsp;<sub>(24)</sub>
-<sub>Larian Divinity · BlackSpace (PAZ/paloc) · id Tech · Decima · Unity CSV · …</sub>
-
-<p>
-  <img src="Img/Baldur'sGate3.png" width="60" height="60" alt="Baldur's Gate 3" title="Baldur's Gate 3" />
-  <img src="Img/CrimsonDesert.png" width="60" height="60" alt="Crimson Desert" title="Crimson Desert" />
-  <img src="Img/WhereWindsMeet.png" width="60" height="60" alt="Where Winds Meet" title="Where Winds Meet" />
-  <img src="Img/TheNextStopJianghuII.png" width="60" height="60" alt="The Next Stop: Jianghu II" title="The Next Stop: Jianghu II" />
-  <img src="Img/AgeOfWushu.png" width="60" height="60" alt="Age of Wushu" title="Age of Wushu" />
-  <img src="Img/7DaysToDie.png" width="60" height="60" alt="7 Days to Die" title="7 Days to Die" />
-  <img src="Img/GodOfWar.png" width="60" height="60" alt="God of War" title="God of War" />
-  <img src="Img/HorizonZeroDawn.png" width="60" height="60" alt="Horizon Zero Dawn" title="Horizon Zero Dawn" />
-  <img src="Img/SpiderManMilesMorales.png" width="60" height="60" alt="Marvel's Spider-Man: Miles Morales" title="Marvel's Spider-Man: Miles Morales" />
-  <img src="Img/DoomEternal.png" width="60" height="60" alt="DOOM Eternal" title="DOOM Eternal" />
-  <img src="Img/RiseOfTheTombRaider.png" width="60" height="60" alt="Rise of the Tomb Raider" title="Rise of the Tomb Raider" />
-  <img src="Img/Mafia.png" width="60" height="60" alt="Mafia" title="Mafia" />
-  <img src="Img/MafiaII.png" width="60" height="60" alt="Mafia II" title="Mafia II" />
-  <img src="Img/MafiaIII.png" width="60" height="60" alt="Mafia III" title="Mafia III" />
-  <img src="Img/Darksiders.png" width="60" height="60" alt="Darksiders" title="Darksiders" />
-  <img src="Img/DarksidersII.png" width="60" height="60" alt="Darksiders II" title="Darksiders II" />
-  <img src="Img/Payday2.png" width="60" height="60" alt="PAYDAY 2" title="PAYDAY 2" />
-  <img src="Img/ShadowWarrior2.png" width="60" height="60" alt="Shadow Warrior 2" title="Shadow Warrior 2" />
-  <img src="Img/WorldWarZ.png" width="60" height="60" alt="World War Z" title="World War Z" />
-  <img src="Img/GrimDawn.png" width="60" height="60" alt="Grim Dawn" title="Grim Dawn" />
-  <img src="Img/TorchlightI.png" width="60" height="60" alt="Torchlight" title="Torchlight" />
-  <img src="Img/TorchlightII.png" width="60" height="60" alt="Torchlight II" title="Torchlight II" />
-  <img src="Img/TorchlightIII.png" width="60" height="60" alt="Torchlight III" title="Torchlight III" />
-  <img src="Img/CivilizationVI.png" width="60" height="60" alt="Sid Meier's Civilization VI" title="Sid Meier's Civilization VI" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Server%20Manager-(35)-DA3B8A?style=for-the-badge&logo=LinuxServer&logoColor=white&color=0891b2&labelColor=DA3B8A" alt="Server Manager" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>Companion tools &amp; supported dedicated servers</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%">
+      <img src="Img/FontTools.png" width="60" height="60" alt="Font Tools" title="Font Tools" />
+      <img src="Img/SteamAchievement.png" width="60" height="60" alt="Steam Achievement" title="Steam Achievement" />
+      <img src="Img/Rust.png" width="60" height="60" alt="Rust (server)" title="Rust — dedicated server" />
+      <img src="Img/Arma3.png" width="60" height="60" alt="Arma 3 (server)" title="Arma 3 — dedicated server" />
+    </td>
+  </tr>
+</table>
 
 ---
 
