@@ -10,7 +10,7 @@
 
 <a href="https://github.com/hoangducdt?tab=followers"><img src="https://img.shields.io/github/followers/hoangducdt?label=Followers&logo=github&style=flat-square&color=0891b2&labelColor=1c1917" alt="Followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=hoangducdt&label=Profile%20views&color=blueviolet&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/badge/Localized%20titles-92+-e11d48?style=flat-square&labelColor=1c1917" alt="Localized titles" />
+<img src="https://img.shields.io/badge/Localized%20titles-92+-e11d48?style=flat-square&logo=GoogleTranslate&logoColor=white" alt="Localized titles" />
 <a href="mailto:hoangduc.dt@hotmail.com"><img src="https://img.shields.io/badge/Email-hoangduc.dt%40hotmail.com-0078D4?style=flat-square&labelColor=1c1917" alt="Email" /></a>
 
 </div>
@@ -52,7 +52,7 @@ I build tools that remove repetitive work — from shop-floor test-hardware util
 <tr>
 <td width="50%" valign="top">
 
-### 🧰 MultiTools &nbsp;<img src="https://img.shields.io/badge/repo-private-555555?style=flat-square" alt="private" />
+### 🧰 MultiTools &nbsp;<img src="https://img.shields.io/badge/repo-private-fa0000?style=flat-square&logo=github" alt="private" />
 
 All-in-one desktop suite for **game translators** and **game-server hosts** — operated locally or remotely via a built-in web panel.
 
@@ -69,7 +69,7 @@ All-in-one desktop suite for **game translators** and **game-server hosts** — 
 </td>
 <td width="50%" valign="top">
 
-### 🏠 Homelab &nbsp;<img src="https://img.shields.io/badge/repo-private-555555?style=flat-square" alt="private" />
+### 🏠 Homelab &nbsp;<img src="https://img.shields.io/badge/repo-private-fa0000?style=flat-square&logo=github" alt="private" />
 
 Personal self-hosted ecosystem orchestrated with **Docker Compose**, exposed via **Cloudflare Tunnel** (no open ports) and fronted by **Caddy**.
 
@@ -292,14 +292,14 @@ Vietnamese translations (**Việt hóa**) released under the **HoangDuc** brand 
     <td><b>Frameworks &amp; Runtime</b></td>
     <td>
       <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-      <img src="https://img.shields.io/badge/Avalonia%20UI%2012-8B44AC?style=flat-square" alt="Avalonia UI 12" />
+      <img src="https://img.shields.io/badge/Avalonia%20UI%2012-8B44AC?style=flat-square&logo=AvaloniaUI" alt="Avalonia UI 12" />
       <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
       <img src="https://img.shields.io/badge/CommunityToolkit.Mvvm-68217A?style=flat-square" alt="CommunityToolkit.Mvvm" />
       <img src="https://img.shields.io/badge/Discord.Net-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord.Net" />
       <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
       <img src="https://img.shields.io/badge/WebView2-0078D4?style=flat-square" alt="WebView2" />
-      <img src="https://img.shields.io/badge/FiveM-F40552?style=flat-square" alt="FiveM" />
+      <img src="https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=FiveM&logoColor=white" alt="FiveM" />
     </td>
   </tr>
   <tr>
@@ -327,9 +327,11 @@ Vietnamese translations (**Việt hóa**) released under the **HoangDuc** brand 
   <tr>
     <td><b>AI / LLM</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=Claude&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/ClaudeCode-D97757?style=flat-square&logo=ClaudeCode&logoColor=white" alt="Claude Code" />
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
       <img src="https://img.shields.io/badge/Open%20WebUI-000000?style=flat-square" alt="Open WebUI" />
-      <img src="https://img.shields.io/badge/LM%20Studio-4B32C3?style=flat-square" alt="LM Studio" />
+      <img src="https://img.shields.io/badge/LM%20Studio-4B32C3?style=flat-square&logo=LMStudio" alt="LM Studio" />
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
       <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square" alt="OpenAI API" />
       <img src="https://img.shields.io/badge/DeepL-0F2B46?style=flat-square&logo=deepl&logoColor=white" alt="DeepL" />
@@ -339,8 +341,8 @@ Vietnamese translations (**Việt hóa**) released under the **HoangDuc** brand 
     <td><b>OS &amp; Desktop</b></td>
     <td>
       <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square" alt="Windows" />
-      <img src="https://img.shields.io/badge/CachyOS%20/%20Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="CachyOS / Arch Linux" />
-      <img src="https://img.shields.io/badge/niri%20%28Wayland%29-FFBC00?style=flat-square&logo=wayland&logoColor=black" alt="niri (Wayland)" />
+      <img src="https://img.shields.io/badge/CachyOS%20/%20Arch%20Linux-00AA88?style=flat-square&logo=CachyOS&logoColor=white" alt="CachyOS / Arch Linux" />
+      <img src="https://img.shields.io/badge/niri%20%28Wayland%29-D55C44?style=flat-square&logo=niri&logoColor=black" alt="niri (Wayland)" />
       <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
       <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
     </td>
@@ -351,7 +353,7 @@ Vietnamese translations (**Việt hóa**) released under the **HoangDuc** brand 
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
       <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square" alt="Visual Studio" />
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" alt="Cursor" />
+      <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=Cursor&logoColor=white" alt="Cursor" />
       <img src="https://img.shields.io/badge/Notepad%2B%2B-90E59A?style=flat-square&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
       <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
       <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square" alt="Illustrator" />
