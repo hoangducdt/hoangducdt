@@ -4,7 +4,7 @@
 
 # Hoàng Đức
 
-**Software Developer · Vietnamese Game Localizer · Electronics Manufacturing Technician**
+<b>Software Developer · Vietnamese Game Localizer · Electronics Manufacturing Technician</b>
 
 I build tools that turn repetitive work into a single click — from game-asset pipelines and dedicated-server management to a complete Linux desktop.
 
@@ -36,7 +36,7 @@ I build tools that turn repetitive work into a single click — from game-asset 
 
 ## 📌 Contents
 
-[About](#-about) · [Featured projects](#-featured-projects) · [Currently building](#-currently-building) · [Localization portfolio](#-game-localization-portfolio) · [Dedicated servers](#%EF%B8%8F-dedicated-servers) · [Tech stack](#-tech-stack) · [Stats](#-github-statistics) · [Contact](#-contact) · [Support](#-support)
+[About](#-about) · [Featured projects](#-featured-projects) · [Currently building](#-currently-building) · [Localization portfolio](#-game-localization-portfolio) · [Dedicated servers](#-dedicated-servers) · [Tech stack](#-tech-stack) · [Stats](#-github-statistics) · [Contact](#-contact) · [Support](#-support)
 
 ---
 
@@ -46,7 +46,7 @@ Electronics manufacturing technician by day, software developer and **Vietnamese
 My work sits where reverse engineering, automation and good UX meet: tear a game's assets apart, translate them with AI and people, and put them back together so players only have to click *Install*.
 
 | Area | Focus |
-|:--|:--|
+| :-- | :-- |
 | 🎮 **Game localization** | Asset extraction &amp; repacking across Unreal, RE Engine, FromSoftware, REDengine, Dunia, RAGE, 4A…; Unicode font injection; text-in-texture atlases; AI translation and voice-dubbing pipelines |
 | 🖥️ **Desktop software** | Cross-platform C# / .NET 10 / Avalonia 12 (MVVM), embedded ASP.NET Core web panel, Discord bot, RSA-signed licensing |
 | 🖧 **Game servers &amp; self-hosting** | Steam dedicated servers (SteamKit2, RCON, live maps), Docker Compose homelab behind Cloudflare Tunnel + Caddy |
@@ -155,7 +155,7 @@ Curated wallpaper collection for Hoàng Đức Dot / Sell — **2,600+ images an
 
 ---
 
-## 🛠️ Currently building
+## 🛠 Currently building
 
 - **MultiTools** — AI **voice dubbing** for game dialogue (speaker-aware lines, batch generation, Desktop ↔ Web panel parity)
 - **Hoàng Đức Sell** — window and wallpaper transition effects with live, looping previews in Settings
